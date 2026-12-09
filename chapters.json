@@ -1,0 +1,152 @@
+[
+  {
+    "file": "chapters/00.md",
+    "title": "Start here · How to use this guide",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · What a Number Means in Hardware",
+    "part": "I · Number representation"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Encodings for Signed Values",
+    "part": "I · Number representation"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · More Than One Encoding per Value",
+    "part": "I · Number representation"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Arithmetic with Independent Residues",
+    "part": "I · Number representation"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · From One-Bit Adders to Counters",
+    "part": "II · Add and subtract"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Computing Carries Ahead of the Sum",
+    "part": "II · Add and subtract"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Fast Adder Tradeoffs",
+    "part": "II · Add and subtract"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Summing More Than Two Inputs",
+    "part": "II · Add and subtract"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Forming Products from Shifted Terms",
+    "part": "III · Multiplication"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Multiplying Several Bits at a Time",
+    "part": "III · Multiplication"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Compressing Partial Products: Trees and Arrays",
+    "part": "III · Multiplication"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Specialized Product Datapaths",
+    "part": "III · Multiplication"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Finding Quotients by Shift and Subtract",
+    "part": "IV · Division"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Retiring Multiple Quotient Bits",
+    "part": "IV · Division"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Divider Specializations and Shared Hardware",
+    "part": "IV · Division"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Quotients by Iterative Refinement",
+    "part": "IV · Division"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Encoding Real Values at a Moving Scale",
+    "part": "V · Real-number arithmetic"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Building Floating-Point Operations",
+    "part": "V · Real-number arithmetic"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Where Arithmetic Errors Come From",
+    "part": "V · Real-number arithmetic"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Exact Results, Bounds, and Certificates",
+    "part": "V · Real-number arithmetic"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Computing Square Roots",
+    "part": "VI · Evaluate functions"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Rotating and Vectoring with CORDIC",
+    "part": "VI · Evaluate functions"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Evaluating Functions by Reduction and Approximation",
+    "part": "VI · Evaluate functions"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24 · Replacing Arithmetic with Tables",
+    "part": "VI · Evaluate functions"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25 · Designing for Arithmetic Throughput",
+    "part": "VII · Build arithmetic units"
+  },
+  {
+    "file": "chapters/26.md",
+    "title": "26 · Reducing Arithmetic Energy",
+    "part": "VII · Build arithmetic units"
+  },
+  {
+    "file": "chapters/27.md",
+    "title": "27 · Arithmetic That Detects or Survives Faults",
+    "part": "VII · Build arithmetic units"
+  },
+  {
+    "file": "chapters/28.md",
+    "title": "28 · Arithmetic on Reconfigurable Fabric",
+    "part": "VII · Build arithmetic units"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · How Arithmetic Hardware Evolved",
+    "part": "Appendix"
+  }
+]
