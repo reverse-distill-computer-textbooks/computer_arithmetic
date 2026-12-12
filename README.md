@@ -1,6 +1,6 @@
 # Computer Arithmetic: Algorithms and Hardware Designs
 
-Original study notes for Behrooz Parhami’s second edition (Oxford University Press, 2010; ISBN 9780195328486). The guide follows all 28 chapters and Appendix A, with 174 numbered sections. Use it alongside the textbook rather than as a replacement for its figures, derivations or exercises.
+Original study notes for Behrooz Parhami’s second edition (Oxford University Press, 2010; ISBN 9780195328486). The guide follows all 28 chapters and Appendix A, with 174 numbered sections. Each chapter is written to be studied on its own, with derivations, worked examples and solved practice problems; the textbook remains a useful reference for its figures and assigned exercises.
 
 - [Start reading in Markdown](chapters/00.md)
 - [Open the chapter index](chapters.json)
